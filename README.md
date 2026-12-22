@@ -1,7 +1,7 @@
 ## Leandro Faria
 
 Senior full-stack engineer in Brasília, Brazil. I work as a solution architect at BRB, a
-state-owned Brazilian bank, and outside that I design, build and operate three products of
+state-owned Brazilian bank, and outside that I design, build and operate two products of
 my own — the same person writes the migration and gets paged when it breaks.
 
 Open to remote roles, full-time or contract. I'm on UTC−3, which overlaps the US working
@@ -10,7 +10,6 @@ day and the European afternoon.
 ### Running right now
 
 - [estudador.com.br](https://www.estudador.com.br) — Next.js · NestJS · MongoDB · DeepSeek API
-- [qrdash.com.br](https://qrdash.com.br) — Next.js · NestJS · MongoDB
 - [repcalc.leandrofaria.com](https://repcalc.leandrofaria.com) — Next.js · [source](https://github.com/leandrofaria/repcalc)
 
 Most of what I build sits in private repositories. The write-ups are on
